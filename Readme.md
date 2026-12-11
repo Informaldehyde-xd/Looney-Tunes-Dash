@@ -11,8 +11,8 @@ only install if you trust the source.
 and a malware test is recommended before for your own satisfaction.
 
 ### Gallery 
-| ![tt](preview/img1.jpg) | ![tt](preview/img2.jpg) |
--------------------------------------- |
+![tt](preview/img1.jpg)  
+![tt](preview/img2.jpg) 
 ![tt](preview/img3.jpg)
 ![tt](preview/img4.jpg)
 ![tt](preview/img5.jpg)
